@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_inherit_filter_orders" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.filter.orders</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="point_of_sale.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            
+            <xpath expr="//div[@id='pos_interface_section']" position="inside">
+                
+                <div class="col-12 col-lg-6 o_setting_box" id="pos_filter_orders_setting">
+                    <div class="o_setting_right_pane">
+                        <span class="o_form_label">Filtro de Órdenes por defecto</span>
+                        <div class="text-muted">
+                            Controla qué órdenes verán por defecto los cajeros en la lista "Cotización/Orden".
+                        </div>
+                        <div class="content-group mt16">
+                            <field name="pos_order_filter" class="o_light_label" widget="radio"/>
+                        </div>
+                    </div>
+                </div>
+
+            </xpath>
+        </field>
+    </record>
+</odoo>

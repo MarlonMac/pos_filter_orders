@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+
+    <t t-name="SaleOrderManagementControlPanel" t-inherit="pos_sale.SaleOrderManagementControlPanel" t-inherit-mode="extension" owl="1">
+        
+        <xpath expr="//div[contains(@class, 'search-box')]" position="after">
+            
+            <div class="item filter-options-container">
+                <div class="button-group">
+                    <div class="filter-btn" 
+                         t-att-class="{ highlight: filterState.selected === 'all' }"
+                         t-on-click="() => this.setFilter('all')">
+                        Todo
+                    </div>
+                    <div class="filter-btn" 
+                         t-att-class="{ highlight: filterState.selected === 'confirmed' }"
+                         t-on-click="() => this.setFilter('confirmed')">
+                        Confirmadas
+                    </div>
+                    <div class="filter-btn" 
+                         t-att-class="{ highlight: filterState.selected === 'to_invoice' }"
+                         t-on-click="() => this.setFilter('to_invoice')">
+                        Por Facturar
+                    </div>
+                </div>
+            </div>
+            
+        </xpath>
+    </t>
+
+</templates>
